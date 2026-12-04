@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+pymysql
+cryptography
+python-dotenv
+sqlglot
+google-genai
+pandas
+pytest
+httpx
