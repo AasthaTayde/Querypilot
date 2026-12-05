@@ -1,0 +1,24 @@
+QUERYpilot QUICK START (Windows PowerShell)
+
+1) Extract this ZIP and open the extracted folder in VS Code.
+2) Backend terminal:
+   cd backend
+   py -3 -m venv venv
+   .\venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   Copy-Item .env.example .env
+   notepad .env
+   # Fill DB credentials and GEMINI_API_KEY, save and close Notepad.
+   uvicorn main:app --reload
+3) Keep that terminal open. Frontend in a SECOND terminal:
+   cd frontend
+   npm install
+   npm run dev
+4) Open the Vite URL (usually http://localhost:5173).
+
+API checks:
+   http://127.0.0.1:8000/health
+   http://127.0.0.1:8000/docs
+
+This package connects to your existing querypilot_db. It does not drop, recreate,
+or seed your database. Never share backend/.env.
